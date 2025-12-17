@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 900,
+  "experience": 2.25,
+  "group": "block_of_jaginite",
+  "ingredient": {
+    "item": "tutorialmod:raw_jaginite_block"
+  },
+  "result": {
+    "id": "tutorialmod:block_of_jaginite"
+  }
+}

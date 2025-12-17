@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 1800,
+  "experience": 0.25,
+  "group": "block_of_jaginite",
+  "ingredient": {
+    "item": "tutorialmod:raw_jaginite_block"
+  },
+  "result": {
+    "id": "tutorialmod:block_of_jaginite"
+  }
+}

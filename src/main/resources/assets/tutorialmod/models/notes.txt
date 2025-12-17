@@ -1,0 +1,2 @@
+Block - Tells the game how the block is displayed and where the textures are located
+Item - Tells the game how the block is displayed in the players inventory

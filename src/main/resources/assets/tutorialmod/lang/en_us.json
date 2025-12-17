@@ -1,0 +1,17 @@
+{
+  "item.tutorialmod.jaginite": "Jaginite",
+  "item.tutorialmod.raw_jaginite": "Raw Jaginite",
+
+  "block.tutorialmod.block_of_jaginite": "Block of Jaginite",
+  "block.tutorialmod.raw_jaginite_block": "Block of Raw Jaginite",
+
+  "block.tutorialmod.jaginite_ore": "Jaginite Ore",
+  "block.tutorialmod.jaginite_deepslate_ore": "Deepslate Jaginite Ore",
+
+  "item.tutorialmod.chisel": "Chisel",
+  "item.tutorialmod.identifier": "Block Identifier",
+  "item.tutorialmod.area_clear_tool": "Area Clear Tool",
+
+  "creativetab.tutorialmod.jaginite_items": "Jaginite Items",
+  "creativetab.tutorialmod.jaginite_blocks": "Jaginite Blocks"
+}

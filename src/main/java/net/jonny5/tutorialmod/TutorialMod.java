@@ -1,6 +1,10 @@
 package net.jonny5.tutorialmod;
 
 import com.mojang.logging.LogUtils;
+import net.jonny5.tutorialmod.component.ModDataComponents;
+import net.jonny5.tutorialmod.item.ModCreativeModeTabs;
+import net.jonny5.tutorialmod.item.ModItems;
+import net.jonny5.tutorialmod.block.ModBlocks;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.food.FoodProperties;
@@ -39,12 +43,17 @@ public class TutorialMod {
 
     public TutorialMod()
     {
-        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
-        // Register the commonSetup method for modloading
-        modEventBus.addListener(this::commonSetup);
-        // Register ourselves for server and other game events we are interested in
+        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus(); // Register the commonSetup method for modloading
+        modEventBus.addListener(this::commonSetup); // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);
 
+
+        ModCreativeModeTabs.register(modEventBus); //Custom creative mode tab
+
+        ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+
+        ModDataComponents.DATA_COMPONENTS.register(modEventBus);
 
 
         // Register the item to a creative tab
@@ -57,8 +66,18 @@ public class TutorialMod {
  
     }
     // Add the example block item to the building blocks tab
-    private void addCreative(BuildCreativeModeTabContentsEvent event){
-        
+    private void addCreative(BuildCreativeModeTabContentsEvent event){ //ADD ITEMS TO CREATIVE TAB HERE
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.JAGINITE);
+            event.accept(ModItems.RAW_JAGINITE);
+        }
+
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.BLOCK_OF_JAGINITE);
+            event.accept(ModBlocks.RAW_JAGINITE_BLOCK);
+            event.accept(ModBlocks.JAGINITE_ORE);
+            event.accept(ModBlocks.JAGINITE_DEEPSLATE_ORE);
+        }
     }
     // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent

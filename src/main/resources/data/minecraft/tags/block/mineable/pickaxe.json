@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tutorialmod:block_of_jaginite",
+    "tutorialmod:raw_jaginite_block",
+    "tutorialmod:jaginite_ore",
+    "tutorialmod:jaginite_deepslate_ore"
+  ]
+}
